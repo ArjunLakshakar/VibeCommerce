@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.container {
+  @apply max-w-7xl mx-auto px-4;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-xl font-medium transition bg-black text-white hover:bg-gray-800;
+}
+
+.card {
+  @apply bg-white p-4 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-200;
+}
+
+@keyframes slideLeft {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.animate-slideLeft {
+  animation: slideLeft 0.3s ease-out;
+}
